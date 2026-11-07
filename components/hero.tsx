@@ -4,6 +4,7 @@ import { useRef } from "react"
 import { motion, useScroll, useTransform } from "framer-motion"
 import { ArrowDownRight } from "lucide-react"
 import Link from "next/link"
+import Image from "next/image"
 
 export function Hero() {
   const containerRef = useRef<HTMLDivElement>(null)
@@ -20,46 +21,16 @@ export function Hero() {
       {/* Background with grain */}
       <div className="absolute inset-0 bg-background" />
       
-      {/* Soft leaf-shadow motif, closely tracing a real shadow reference, rotated to sit on the diagonal */}
-      <motion.svg
-        className="leaf-shadow absolute top-[-6%] right-[3%] w-[480px] h-[820px] pointer-events-none"
-        viewBox="0 0 400 700"
-        animate={{ rotate: [0, 1.2, 0], x: [0, 8, 0] }}
-        transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
-        style={{ transformOrigin: "50% 50%" }}
-      >
-        <defs>
-          <path id="leaf-lance" d="M0,-68 C22,-62 26,-15 24,20 C22,50 12,68 0,72 C-12,68 -22,50 -24,20 C-26,-15 -22,-62 0,-68 Z" />
-          <path id="leaf-sliver" d="M0,-58 C10,-53 12,-12 11,18 C10,42 5,58 0,62 C-5,58 -10,42 -11,18 C-12,-12 -10,-53 0,-58 Z" />
-        </defs>
-        <g transform="rotate(38 200 350)">
-          {/* main stem */}
-          <path d="M200 660 C 198 560, 202 460, 198 360 C 196 300, 200 230, 205 150 C 208 110, 215 80, 225 50"
-                stroke="#3d3a2f" strokeWidth="5" fill="none" strokeLinecap="round" />
-
-          {/* top cluster: three overlapping leaves forming a rounded crown */}
-          <use href="#leaf-lance" transform="translate(222 45) rotate(-8) scale(1.15)" />
-          <use href="#leaf-lance" transform="translate(268 95) rotate(38) scale(1.0)" />
-          <use href="#leaf-sliver" transform="translate(245 110) rotate(8) scale(0.7)" />
-          <use href="#leaf-sliver" transform="translate(230 130) rotate(-15) scale(0.55)" />
-
-          {/* upper-mid pair */}
-          <use href="#leaf-lance" transform="translate(118 205) rotate(-45) scale(1.35)" />
-          <use href="#leaf-lance" transform="translate(270 255) rotate(35) scale(1.2)" />
-
-          {/* mid leaf, longer */}
-          <use href="#leaf-lance" transform="translate(150 330) rotate(-30) scale(1.5)" />
-
-          {/* lower thin slivers */}
-          <use href="#leaf-sliver" transform="translate(95 415) rotate(-58) scale(1.1)" />
-          <use href="#leaf-sliver" transform="translate(70 500) rotate(-65) scale(1.0)" />
-          <use href="#leaf-lance" transform="translate(285 420) rotate(48) scale(1.05)" />
-
-          {/* bottom heart-shaped overlapping pair */}
-          <use href="#leaf-lance" transform="translate(180 545) rotate(20) scale(1.3)" />
-          <use href="#leaf-lance" transform="translate(228 555) rotate(-18) scale(1.25)" />
-        </g>
-      </motion.svg>
+      {/* Главное фото справа */}
+      <div className="absolute inset-y-0 right-0 w-full md:w-1/2 pointer-events-none opacity-40 md:opacity-100">
+        <Image
+          src="/main.jpg"
+          alt="Украшения ручной работы Accents"
+          fill
+          priority
+          className="object-cover"
+        />
+      </div>
 
       {/* Main content */}
       <motion.div 
