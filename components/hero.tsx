@@ -22,7 +22,7 @@ export function Hero() {
       <div className="absolute inset-0 bg-background" />
       
       {/* Главное фото справа */}
-      <div className="absolute top-28 bottom-32 right-6 md:right-28 w-[55%] md:w-[28vw] max-w-[440px] overflow-hidden rounded-2xl pointer-events-none opacity-40 md:opacity-100">
+      <div className="absolute top-28 bottom-32 right-6 md:right-[10vw] w-[55%] md:w-[34vw] max-w-[600px] overflow-hidden pointer-events-none opacity-40 md:opacity-100">
         <Image
           src="/main.jpeg"
           alt="Украшения ручной работы Accents"
