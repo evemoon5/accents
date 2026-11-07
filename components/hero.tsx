@@ -24,7 +24,7 @@ export function Hero() {
       {/* Главное фото справа */}
       <div className="absolute inset-y-0 right-0 w-full md:w-1/2 pointer-events-none opacity-40 md:opacity-100">
         <Image
-          src="/main.jpg"
+          src="/main.jpeg"
           alt="Украшения ручной работы Accents"
           fill
           priority
