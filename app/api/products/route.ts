@@ -6,7 +6,7 @@ export async function GET() {
   const db = env.DB as D1Database
 
   const { results } = await db
-    .prepare("SELECT id, name, description, price, category, photo_key, created_at FROM products ORDER BY created_at DESC")
+    .prepare("SELECT id, name, description, price, category, photo_key, sold_out, created_at FROM products ORDER BY sold_out ASC, created_at DESC")
     .all()
 
   const publicPhotoUrl = process.env.NEXT_PUBLIC_R2_PUBLIC_URL
@@ -17,6 +17,7 @@ export async function GET() {
     description: row.description,
     price: row.price,
     category: row.category,
+    soldOut: row.sold_out === 1,
     image: row.photo_key ? `${publicPhotoUrl}/${row.photo_key}` : null,
   }))
 

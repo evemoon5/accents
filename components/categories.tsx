@@ -12,7 +12,7 @@ const categories = [
     subtitle: "Behind the scenes",
     description: "Украшения в процессе: инструменты, руки, полусобранные вещи — то, что обычно не видно",
     tag: "В процессе",
-    image: "https://picsum.photos/seed/accents-stones/1200/800",
+    image: `${process.env.NEXT_PUBLIC_R2_PUBLIC_URL}/process-cover2.jpg`,
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const categories = [
     subtitle: "На вид съедобное",
     description: "Новая история украшений, которая скоро выйдет на свет",
     tag: "Скоро",
-    image: "https://picsum.photos/seed/accents-metal/1200/800",
+    image: `${process.env.NEXT_PUBLIC_R2_PUBLIC_URL}/drop3.jpg`,
   },
   {
     id: 3,
@@ -28,7 +28,7 @@ const categories = [
     subtitle: "Aesthetic feed",
     description: "Эстетика мастерской без слов: то, как мы видим свои украшения",
     tag: "Смотреть",
-    image: "https://picsum.photos/seed/accents-beads/1200/800",
+    image: null,
   },
 ]
 
@@ -88,12 +88,20 @@ export function Categories() {
             >
               <Link href={`#category-${category.id}`} className="block h-full">
                 {/* Image */}
-                <Image
-                  src={category.image}
-                  alt={category.title}
-                  fill
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
-                />
+                {category.image ? (
+                  <Image
+                    src={category.image}
+                    alt={category.title}
+                    fill
+                    className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  />
+                ) : (
+                  <div className="absolute inset-0 flex items-center justify-center pb-24 md:pb-10 bg-gradient-to-br from-background to-secondary">
+                    <span className="select-none text-[22vw] md:text-[14vw] font-bold uppercase leading-none tracking-[0.1em] text-foreground/20">
+                      SOON
+                    </span>
+                  </div>
+                )}
                 
                 {/* Overlay */}
                 <div className="absolute inset-0 bg-gradient-to-t from-background via-background/20 to-transparent opacity-80" />

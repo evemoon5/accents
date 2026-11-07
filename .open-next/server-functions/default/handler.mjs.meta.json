@@ -4790,7 +4790,7 @@
       "format": "cjs"
     },
     ".open-next/server-functions/default/.next/server/chunks/[root-of-the-server]__15knnr2._.js": {
-      "bytes": 180186,
+      "bytes": 180233,
       "imports": [
         {
           "path": ".open-next/server-functions/default/node_modules/next/dist/compiled/next-server/app-route-turbo.runtime.prod.js",
@@ -4816,8 +4816,8 @@
       ],
       "format": "cjs"
     },
-    ".open-next/server-functions/default/.next/server/chunks/ssr/_2052-7h._.js": {
-      "bytes": 298285,
+    ".open-next/server-functions/default/.next/server/chunks/ssr/_0kp9gnb._.js": {
+      "bytes": 301198,
       "imports": [],
       "format": "cjs"
     },
@@ -4975,9 +4975,9 @@
           "original": "/home/eve/projects/accents/.open-next/server-functions/default/.next/server/chunks/ssr/[root-of-the-server]__0ljvrnh._.js"
         },
         {
-          "path": ".open-next/server-functions/default/.next/server/chunks/ssr/_2052-7h._.js",
+          "path": ".open-next/server-functions/default/.next/server/chunks/ssr/_0kp9gnb._.js",
           "kind": "require-call",
-          "original": "/home/eve/projects/accents/.open-next/server-functions/default/.next/server/chunks/ssr/_2052-7h._.js"
+          "original": "/home/eve/projects/accents/.open-next/server-functions/default/.next/server/chunks/ssr/_0kp9gnb._.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/chunks/ssr/_next-internal_server_app_page_actions_0hhsz1j.js",
@@ -5141,9 +5141,9 @@
           "original": "/home/eve/projects/accents/.open-next/server-functions/default/.next/server/chunks/ssr/[root-of-the-server]__0ljvrnh._.js"
         },
         {
-          "path": ".open-next/server-functions/default/.next/server/chunks/ssr/_2052-7h._.js",
+          "path": ".open-next/server-functions/default/.next/server/chunks/ssr/_0kp9gnb._.js",
           "kind": "require-call",
-          "original": "/home/eve/projects/accents/.open-next/server-functions/default/.next/server/chunks/ssr/_2052-7h._.js"
+          "original": "/home/eve/projects/accents/.open-next/server-functions/default/.next/server/chunks/ssr/_0kp9gnb._.js"
         },
         {
           "path": ".open-next/server-functions/default/.next/server/chunks/ssr/_next-internal_server_app_page_actions_0hhsz1j.js",
@@ -8043,7 +8043,7 @@
           "bytesInOutput": 197117
         },
         ".open-next/server-functions/default/.next/server/chunks/[root-of-the-server]__15knnr2._.js": {
-          "bytesInOutput": 186463
+          "bytesInOutput": 186511
         },
         ".open-next/server-functions/default/.next/server/chunks/_next-internal_server_app_api_products_route_actions_18pcx8b.js": {
           "bytesInOutput": 273
@@ -8051,8 +8051,8 @@
         ".open-next/server-functions/default/.next/server/chunks/ssr/[root-of-the-server]__0ljvrnh._.js": {
           "bytesInOutput": 7151
         },
-        ".open-next/server-functions/default/.next/server/chunks/ssr/_2052-7h._.js": {
-          "bytesInOutput": 329810
+        ".open-next/server-functions/default/.next/server/chunks/ssr/_0kp9gnb._.js": {
+          "bytesInOutput": 332817
         },
         ".open-next/server-functions/default/.next/server/chunks/ssr/_next-internal_server_app_page_actions_0hhsz1j.js": {
           "bytesInOutput": 249
@@ -8061,10 +8061,10 @@
           "bytesInOutput": 361
         },
         ".open-next/server-functions/default/.next/server/chunks/[turbopack]_runtime.js": {
-          "bytesInOutput": 17294
+          "bytesInOutput": 17299
         },
         ".open-next/server-functions/default/.next/server/chunks/ssr/[turbopack]_runtime.js": {
-          "bytesInOutput": 17309
+          "bytesInOutput": 17314
         },
         ".open-next/server-functions/default/.next/server/app/_global-error/page.js": {
           "bytesInOutput": 682
@@ -8235,7 +8235,7 @@
           "bytesInOutput": 57617
         }
       },
-      "bytes": 3335228
+      "bytes": 3338293
     }
   }
 }
