@@ -88,7 +88,7 @@ export function FeaturedProducts() {
     : products.filter((product) => product.category === activeFilter)
 
   return (
-    <section id="catalog" className="relative py-32 md:py-48 bg-card">
+    <section id="catalog" className="relative py-32 md:py-48 bg-primary text-primary-foreground">
       {/* Section header */}
       <div className="px-6 md:px-12 mb-16 md:mb-24">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8">
@@ -97,7 +97,7 @@ export function FeaturedProducts() {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              className="text-primary text-sm tracking-[0.3em] uppercase"
+              className="text-primary-foreground/60 text-sm tracking-[0.3em] uppercase"
             >
               02 / Каталог
             </motion.span>
@@ -115,7 +115,7 @@ export function FeaturedProducts() {
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 0.15 }}
-              className="text-muted-foreground max-w-sm text-lg mt-4"
+              className="text-primary-foreground/80 max-w-sm text-lg mt-4"
             >
               Ни одно украшение не повторяется дважды — выбирайте то, что есть сейчас.
             </motion.p>
@@ -133,8 +133,8 @@ export function FeaturedProducts() {
                 onClick={() => setActiveFilter(filter)}
                 className={`px-4 py-2 text-sm uppercase tracking-widest border transition-all ${
                   filter === activeFilter
-                    ? 'border-primary bg-primary text-primary-foreground' 
-                    : 'border-border hover:border-primary hover:text-primary'
+                    ? 'border-primary-foreground bg-primary-foreground text-primary'
+                    : 'border-primary-foreground/30 hover:border-primary-foreground'
                 }`}
               >
                 {filter}
@@ -147,10 +147,10 @@ export function FeaturedProducts() {
       {/* Products grid */}
       <div className="px-6 md:px-12">
         {loading && (
-          <p className="text-muted-foreground text-center py-12">Загружаем изделия…</p>
+          <p className="text-primary-foreground/70 text-center py-12">Загружаем изделия…</p>
         )}
         {!loading && filteredProducts.length === 0 && (
-          <p className="text-muted-foreground text-center py-12">Пока здесь пусто — изделия скоро появятся.</p>
+          <p className="text-primary-foreground/70 text-center py-12">Пока здесь пусто — изделия скоро появятся.</p>
         )}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-6 gap-y-12">
           {filteredProducts.map((product, i) => (
@@ -221,14 +221,14 @@ export function FeaturedProducts() {
               {/* Product info */}
               <div className="flex justify-between items-start">
                 <div>
-                  <span className="text-xs uppercase tracking-widest text-muted-foreground">
+                  <span className="text-xs uppercase tracking-widest text-primary-foreground/60">
                     {product.category}
                   </span>
-                  <h3 className="text-lg font-medium mt-1 group-hover:text-primary transition-colors">
+                  <h3 className="text-lg font-medium mt-1 group-hover:text-primary-foreground/70 transition-colors">
                     {product.name}
                   </h3>
                   {product.description && (
-                    <p className="text-sm text-muted-foreground mt-1 max-w-xs">
+                    <p className="text-sm text-primary-foreground/70 mt-1 max-w-xs">
                       {product.description}
                     </p>
                   )}
@@ -249,7 +249,7 @@ export function FeaturedProducts() {
         viewport={{ once: true }}
         className="px-6 md:px-12 mt-16 md:mt-24 text-center"
       >
-        <button className="inline-flex items-center gap-4 px-8 py-4 border border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all text-sm uppercase tracking-widest">
+        <button className="inline-flex items-center gap-4 px-8 py-4 border border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary transition-all text-sm uppercase tracking-widest">
           Смотреть все изделия
           <Plus className="h-4 w-4" />
         </button>
