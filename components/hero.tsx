@@ -23,14 +23,12 @@ export function Hero() {
       
       {/* Главное фото справа */}
       <div
-        className="absolute top-28 bottom-32 right-6 md:right-[10vw] w-[55%] md:w-[34vw] max-w-[600px] overflow-hidden pointer-events-none opacity-40 md:opacity-100"
+        className="absolute top-28 bottom-32 right-6 md:right-[10vw] w-[55%] md:w-[34vw] max-w-[600px] overflow-hidden pointer-events-none mix-blend-multiply opacity-40 md:opacity-100"
         style={{
           WebkitMaskImage:
-            "linear-gradient(to right, transparent, black 14px, black calc(100% - 14px), transparent), linear-gradient(to bottom, transparent, black 14px, black calc(100% - 14px), transparent)",
-          WebkitMaskComposite: "source-in",
+            "radial-gradient(ellipse closest-side at center, black 40%, transparent 100%)",
           maskImage:
-            "linear-gradient(to right, transparent, black 14px, black calc(100% - 14px), transparent), linear-gradient(to bottom, transparent, black 14px, black calc(100% - 14px), transparent)",
-          maskComposite: "intersect",
+            "radial-gradient(ellipse closest-side at center, black 40%, transparent 100%)",
         }}
       >
         <Image
