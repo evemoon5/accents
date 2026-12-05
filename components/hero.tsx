@@ -22,15 +22,30 @@ export function Hero() {
       <div className="absolute inset-0 bg-background" />
       
       {/* Главное фото справа */}
-      <div
-        className="absolute top-20 bottom-0 right-0 w-[55%] md:w-auto md:aspect-[3/2] md:max-w-[80vw] overflow-hidden pointer-events-none opacity-40 md:opacity-100"
-        style={{
-          WebkitMaskImage:
-            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.03) 10%, rgba(0,0,0,0.1) 20%, rgba(0,0,0,0.22) 30%, rgba(0,0,0,0.45) 40%, rgba(0,0,0,0.75) 46%, black 52%)",
-          maskImage:
-            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.03) 10%, rgba(0,0,0,0.1) 20%, rgba(0,0,0,0.22) 30%, rgba(0,0,0,0.45) 40%, rgba(0,0,0,0.75) 46%, black 52%)",
-        }}
-      >
+      <div className="absolute top-20 bottom-0 right-0 w-[55%] md:w-auto md:aspect-square pointer-events-none opacity-40 md:opacity-100">
+        {/* Левый край фото «размазан» влево, как мазок кистью: крайняя полоска картинки растянута и плавно тает */}
+        <svg
+          aria-hidden="true"
+          className="hidden md:block absolute right-full top-0 h-full w-[28vw]"
+          viewBox="0 0 2 100"
+          preserveAspectRatio="none"
+          style={{
+            filter: "blur(6px)",
+            WebkitMaskImage:
+              "linear-gradient(to left, black 0%, rgba(0,0,0,0.75) 12%, rgba(0,0,0,0.45) 30%, rgba(0,0,0,0.2) 55%, rgba(0,0,0,0.07) 80%, transparent 100%)",
+            maskImage:
+              "linear-gradient(to left, black 0%, rgba(0,0,0,0.75) 12%, rgba(0,0,0,0.45) 30%, rgba(0,0,0,0.2) 55%, rgba(0,0,0,0.07) 80%, transparent 100%)",
+          }}
+        >
+          <image
+            href="/main.jpeg"
+            x="0"
+            y="0"
+            width="100"
+            height="100"
+            preserveAspectRatio="xMidYMid slice"
+          />
+        </svg>
         <Image
           src="/main.jpeg"
           alt="Украшения ручной работы Accents"
