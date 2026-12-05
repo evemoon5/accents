@@ -22,17 +22,7 @@ export function Hero() {
       <div className="absolute inset-0 bg-background" />
       
       {/* Главное фото справа */}
-      <div
-        className="absolute top-28 bottom-32 right-6 md:right-[10vw] w-[55%] md:w-[34vw] max-w-[600px] overflow-hidden pointer-events-none opacity-40 md:opacity-100"
-        style={{
-          WebkitMaskImage:
-            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.5) 0.4%, black 1%, black 99%, rgba(0,0,0,0.5) 99.6%, transparent 100%), linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.5) 0.4%, black 1%, black 99%, rgba(0,0,0,0.5) 99.6%, transparent 100%)",
-          WebkitMaskComposite: "source-in",
-          maskImage:
-            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.5) 0.4%, black 1%, black 99%, rgba(0,0,0,0.5) 99.6%, transparent 100%), linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.5) 0.4%, black 1%, black 99%, rgba(0,0,0,0.5) 99.6%, transparent 100%)",
-          maskComposite: "intersect",
-        }}
-      >
+      <div className="absolute top-20 bottom-0 right-0 w-[55%] md:w-[34vw] max-w-[600px] overflow-hidden pointer-events-none opacity-40 md:opacity-100">
         <Image
           src="/main.jpeg"
           alt="Украшения ручной работы Accents"
@@ -118,23 +108,6 @@ export function Hero() {
           ))}
         </div>
       </div>
-
-      {/* Scroll indicator */}
-      <motion.div
-        initial={{ opacity: 0 }}
-        animate={{ opacity: 1 }}
-        transition={{ delay: 1.2 }}
-        className="absolute bottom-24 right-6 md:right-12 flex flex-col items-center gap-2"
-      >
-        <span className="text-xs uppercase tracking-widest text-muted-foreground hidden md:block" style={{ writingMode: 'vertical-rl', transform: 'rotate(180deg)' }}>
-          Скролл
-        </span>
-        <motion.div
-          animate={{ y: [0, 8, 0] }}
-          transition={{ duration: 1.5, repeat: Infinity }}
-          className="w-px h-16 bg-gradient-to-b from-primary to-transparent"
-        />
-      </motion.div>
     </section>
   )
 }
