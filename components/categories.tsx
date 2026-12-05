@@ -34,7 +34,7 @@ const categories = [
 
 export function Categories() {
   return (
-    <section id="lookbook" className="relative py-32 md:py-48">
+    <section id="lookbook" className="relative py-32 md:py-48 bg-primary text-primary-foreground">
       {/* Section header - asymmetric */}
       <div className="px-6 md:px-12 mb-16 md:mb-24">
         <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-8">
@@ -43,7 +43,7 @@ export function Categories() {
               initial={{ opacity: 0 }}
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
-              className="text-primary text-sm tracking-[0.3em] uppercase"
+              className="text-primary-foreground/60 text-sm tracking-[0.3em] uppercase"
             >
               01 / LOOKBOOK
             </motion.span>
@@ -62,7 +62,7 @@ export function Categories() {
             whileInView={{ opacity: 1 }}
             viewport={{ once: true }}
             transition={{ delay: 0.2 }}
-            className="text-muted-foreground max-w-sm text-lg"
+            className="text-primary-foreground/80 max-w-sm text-lg"
           >
             Три взгляда на одну мастерскую: то, что рождается, то, что выходит новым, и то, как это живёт дальше.
           </motion.p>
