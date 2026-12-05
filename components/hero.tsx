@@ -23,12 +23,14 @@ export function Hero() {
       
       {/* Главное фото справа */}
       <div
-        className="absolute top-28 bottom-32 right-6 md:right-[10vw] w-[55%] md:w-[34vw] max-w-[600px] overflow-hidden pointer-events-none mix-blend-multiply opacity-40 md:opacity-100"
+        className="absolute top-28 bottom-32 right-6 md:right-[10vw] w-[55%] md:w-[34vw] max-w-[600px] overflow-hidden pointer-events-none opacity-40 md:opacity-100"
         style={{
           WebkitMaskImage:
-            "radial-gradient(ellipse closest-side at center, black 40%, transparent 100%)",
+            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.2) 3%, rgba(0,0,0,0.6) 7%, black 12%, black 88%, rgba(0,0,0,0.6) 93%, rgba(0,0,0,0.2) 97%, transparent 100%), linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.2) 3%, rgba(0,0,0,0.6) 7%, black 12%, black 88%, rgba(0,0,0,0.6) 93%, rgba(0,0,0,0.2) 97%, transparent 100%)",
+          WebkitMaskComposite: "source-in",
           maskImage:
-            "radial-gradient(ellipse closest-side at center, black 40%, transparent 100%)",
+            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.2) 3%, rgba(0,0,0,0.6) 7%, black 12%, black 88%, rgba(0,0,0,0.6) 93%, rgba(0,0,0,0.2) 97%, transparent 100%), linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.2) 3%, rgba(0,0,0,0.6) 7%, black 12%, black 88%, rgba(0,0,0,0.6) 93%, rgba(0,0,0,0.2) 97%, transparent 100%)",
+          maskComposite: "intersect",
         }}
       >
         <Image
