@@ -25,3 +25,5 @@ coverage/
 cloudflare-env.d.ts
 worker-configuration.d.ts
 photos/
+.wrangler/
+db-backup.sql
