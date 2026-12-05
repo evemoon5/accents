@@ -12,7 +12,7 @@ const categories = [
     subtitle: "Behind the scenes",
     description: "Украшения в процессе: инструменты, руки, полусобранные вещи — то, что обычно не видно",
     tag: "В процессе",
-    image: `${process.env.NEXT_PUBLIC_R2_PUBLIC_URL}/process-cover2.jpg`,
+    image: "/process-coverfin.jpeg",
   },
   {
     id: 2,
@@ -20,7 +20,7 @@ const categories = [
     subtitle: "На вид съедобное",
     description: "Новая история украшений, которая скоро выйдет на свет",
     tag: "Скоро",
-    image: `${process.env.NEXT_PUBLIC_R2_PUBLIC_URL}/drop3.jpg`,
+    image: "/dropfin.jpeg",
   },
   {
     id: 3,
