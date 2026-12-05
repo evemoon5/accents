@@ -26,7 +26,7 @@ export function Hero() {
         {/* Левый край фото «размазан» влево, как мазок кистью: крайняя полоска картинки растянута и плавно тает */}
         <svg
           aria-hidden="true"
-          className="hidden md:block absolute right-full top-0 h-full w-[28vw]"
+          className="hidden md:block absolute right-[90%] top-0 h-full w-[calc(28vw+10%)]"
           viewBox="0 0 2 100"
           preserveAspectRatio="none"
           style={{
@@ -52,6 +52,12 @@ export function Hero() {
           fill
           priority
           className="object-cover"
+          style={{
+            WebkitMaskImage:
+              "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.25) 2.5%, rgba(0,0,0,0.6) 6%, black 10%)",
+            maskImage:
+              "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.25) 2.5%, rgba(0,0,0,0.6) 6%, black 10%)",
+          }}
         />
       </div>
 
