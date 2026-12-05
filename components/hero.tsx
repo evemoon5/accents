@@ -26,10 +26,10 @@ export function Hero() {
         className="absolute top-28 bottom-32 right-6 md:right-[10vw] w-[55%] md:w-[34vw] max-w-[600px] overflow-hidden pointer-events-none opacity-40 md:opacity-100"
         style={{
           WebkitMaskImage:
-            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.25) 1%, rgba(0,0,0,0.6) 2.5%, black 4.5%, black 95.5%, rgba(0,0,0,0.6) 97.5%, rgba(0,0,0,0.25) 99%, transparent 100%), linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.25) 1%, rgba(0,0,0,0.6) 2.5%, black 4.5%, black 95.5%, rgba(0,0,0,0.6) 97.5%, rgba(0,0,0,0.25) 99%, transparent 100%)",
+            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.5) 0.4%, black 1%, black 99%, rgba(0,0,0,0.5) 99.6%, transparent 100%), linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.5) 0.4%, black 1%, black 99%, rgba(0,0,0,0.5) 99.6%, transparent 100%)",
           WebkitMaskComposite: "source-in",
           maskImage:
-            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.25) 1%, rgba(0,0,0,0.6) 2.5%, black 4.5%, black 95.5%, rgba(0,0,0,0.6) 97.5%, rgba(0,0,0,0.25) 99%, transparent 100%), linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.25) 1%, rgba(0,0,0,0.6) 2.5%, black 4.5%, black 95.5%, rgba(0,0,0,0.6) 97.5%, rgba(0,0,0,0.25) 99%, transparent 100%)",
+            "linear-gradient(to right, transparent 0%, rgba(0,0,0,0.5) 0.4%, black 1%, black 99%, rgba(0,0,0,0.5) 99.6%, transparent 100%), linear-gradient(to bottom, transparent 0%, rgba(0,0,0,0.5) 0.4%, black 1%, black 99%, rgba(0,0,0,0.5) 99.6%, transparent 100%)",
           maskComposite: "intersect",
         }}
       >
