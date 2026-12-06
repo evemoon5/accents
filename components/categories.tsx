@@ -124,7 +124,7 @@ export function Categories() {
                       </span>
                     )}
                     {/* Буквы: бежевые с серо-коричневой окантовкой; при наведении — серо-коричневые с бежевой окантовкой */}
-                    <h3 className="text-4xl md:text-5xl lg:text-6xl font-bold uppercase mt-2 text-background [-webkit-text-stroke:3px_var(--muted-foreground)] [paint-order:stroke_fill] group-hover:text-muted-foreground group-hover:[-webkit-text-stroke-color:var(--background)] transition-[color,-webkit-text-stroke-color] duration-300">
+                    <h3 className="text-4xl md:text-5xl lg:text-6xl font-bold uppercase mt-2 text-background [-webkit-text-stroke:1px_var(--muted-foreground)] [paint-order:stroke_fill] group-hover:text-muted-foreground group-hover:[-webkit-text-stroke-color:var(--background)] transition-[color,-webkit-text-stroke-color] duration-300">
                       {category.title}
                     </h3>
                     <p className="text-muted-foreground mt-3 max-w-md">
