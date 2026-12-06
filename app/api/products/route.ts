@@ -6,7 +6,7 @@ export async function GET() {
   const db = env.DB as D1Database
 
   const { results } = await db
-    .prepare("SELECT id, name, description, price, category, photo_key, sold_out, created_at FROM products ORDER BY sold_out ASC, created_at DESC")
+    .prepare("SELECT id, name, description, price, category, photo_key, sold_out, created_at FROM products ORDER BY id ASC")
     .all()
 
   // Адрес хранилища фото: на Cloudflare берём из wrangler.toml, локально из .env.local
