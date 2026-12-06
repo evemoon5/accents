@@ -99,7 +99,7 @@ export function FeaturedProducts() {
               viewport={{ once: true }}
               className="text-primary text-sm tracking-[0.3em] uppercase"
             >
-              02 / Каталог
+              01 / Каталог
             </motion.span>
             <motion.h2
               initial={{ opacity: 0, y: 40 }}

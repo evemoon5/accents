@@ -8,10 +8,9 @@ import Image from "next/image"
 const categories = [
   {
     id: 1,
-    title: "Тизер",
+    title: "Work in progress",
     subtitle: "Behind the scenes",
-    description: "Украшения в процессе: инструменты, руки, полусобранные вещи — то, что обычно не видно",
-    tag: "В процессе",
+    description: "Украшения в процессе - то, что обычно не видно",
     image: "/process-coverfin1.jpeg",
   },
   {
@@ -26,8 +25,7 @@ const categories = [
     id: 3,
     title: "Showreel",
     subtitle: "Aesthetic feed",
-    description: "Эстетика мастерской без слов: то, как мы видим свои украшения",
-    tag: "Смотреть",
+    description: "Жизнь и эстетика украшений",
     image: null,
   },
 ]
@@ -45,7 +43,7 @@ export function Categories() {
               viewport={{ once: true }}
               className="text-primary-foreground/60 text-sm tracking-[0.3em] uppercase"
             >
-              01 / LOOKBOOK
+              02 / LOOKBOOK
             </motion.span>
             <motion.h2
               initial={{ opacity: 0, y: 40 }}
@@ -120,10 +118,16 @@ export function Categories() {
                   
                   {/* Bottom */}
                   <div>
-                    <span className="text-primary text-xs tracking-widest uppercase">
-                      {category.tag}
-                    </span>
-                    <h3 className="text-4xl md:text-5xl lg:text-6xl font-bold uppercase mt-2 group-hover:text-primary transition-colors">
+                    {"tag" in category && category.tag && (
+                      <span className="block text-primary text-xs tracking-widest uppercase">
+                        {category.tag}
+                      </span>
+                    )}
+                    {/* Буквы с зелёной окантовкой: читаются на светлом фоне; при наведении становятся бежевыми */}
+                    <h3
+                      className="text-4xl md:text-5xl lg:text-6xl font-bold uppercase mt-2 text-foreground group-hover:text-background transition-colors"
+                      style={{ WebkitTextStroke: "3px var(--primary)", paintOrder: "stroke fill" }}
+                    >
                       {category.title}
                     </h3>
                     <p className="text-muted-foreground mt-3 max-w-md">

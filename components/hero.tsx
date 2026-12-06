@@ -22,7 +22,7 @@ export function Hero() {
       <div className="absolute inset-0 bg-background" />
       
       {/* Главное фото справа */}
-      <div className="absolute top-20 bottom-0 right-0 w-[55%] md:w-auto md:aspect-square pointer-events-none opacity-40 md:opacity-100">
+      <div className="absolute top-[76px] bottom-0 right-0 w-[55%] md:w-auto md:aspect-square pointer-events-none opacity-40 md:opacity-100">
         {/* Левый край фото «размазан» влево, как мазок кистью: крайняя полоска картинки растянута и плавно тает */}
         <svg
           aria-hidden="true"
