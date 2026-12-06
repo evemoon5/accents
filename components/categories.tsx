@@ -12,7 +12,7 @@ const categories = [
     subtitle: "Behind the scenes",
     description: "Украшения в процессе: инструменты, руки, полусобранные вещи — то, что обычно не видно",
     tag: "В процессе",
-    image: "/process-coverfin.jpeg",
+    image: "/process-coverfin1.jpeg",
   },
   {
     id: 2,
