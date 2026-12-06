@@ -20,11 +20,11 @@ export function Header() {
 
   return (
     <>
-      <header className="fixed top-0 left-0 right-0 z-50 bg-primary">
+      <header className="fixed top-0 left-0 right-0 z-50 bg-background">
         <div className="flex items-center justify-between px-6 py-6 md:px-12">
           {/* Logo */}
           <Link href="/" className="group">
-            <Logo className="text-xl font-bold tracking-[0.3em] text-primary-foreground" />
+            <Logo className="text-xl font-bold tracking-[0.3em] text-foreground" />
           </Link>
 
           {/* Desktop Nav */}
@@ -33,7 +33,7 @@ export function Header() {
               <Link
                 key={item.label}
                 href={item.href}
-                className="text-sm tracking-widest uppercase text-primary-foreground hover:opacity-60 transition-opacity"
+                className="text-sm tracking-widest uppercase text-foreground hover:opacity-60 transition-opacity"
               >
                 {item.label}
               </Link>
@@ -42,10 +42,10 @@ export function Header() {
 
           {/* Right side */}
           <div className="flex items-center gap-6">
-            <Link href="#cart" className="relative text-primary-foreground">
+            <Link href="#cart" className="relative text-foreground">
               <ShoppingBag className="h-5 w-5" />
               {cartCount > 0 && (
-                <span className="absolute -top-2 -right-2 h-4 w-4 bg-primary-foreground text-primary text-[10px] flex items-center justify-center font-bold">
+                <span className="absolute -top-2 -right-2 h-4 w-4 bg-primary text-primary-foreground text-[10px] flex items-center justify-center font-bold">
                   {cartCount}
                 </span>
               )}
@@ -53,7 +53,7 @@ export function Header() {
             
             <button
               onClick={() => setIsOpen(true)}
-              className="md:hidden text-primary-foreground"
+              className="md:hidden text-foreground"
               aria-label="Открыть меню"
             >
               <Menu className="h-6 w-6" />

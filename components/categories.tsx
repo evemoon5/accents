@@ -8,7 +8,7 @@ import Image from "next/image"
 const categories = [
   {
     id: 1,
-    title: "Work in progress",
+    title: "WIP",
     subtitle: "Behind the scenes",
     description: "Украшения в процессе - то, что обычно не видно",
     image: "/process-coverfin1.jpeg",
@@ -123,11 +123,8 @@ export function Categories() {
                         {category.tag}
                       </span>
                     )}
-                    {/* Буквы с зелёной окантовкой: читаются на светлом фоне; при наведении становятся бежевыми */}
-                    <h3
-                      className="text-4xl md:text-5xl lg:text-6xl font-bold uppercase mt-2 text-foreground group-hover:text-background transition-colors"
-                      style={{ WebkitTextStroke: "3px var(--primary)", paintOrder: "stroke fill" }}
-                    >
+                    {/* Буквы: бежевые с серо-коричневой окантовкой; при наведении — серо-коричневые с бежевой окантовкой */}
+                    <h3 className="text-4xl md:text-5xl lg:text-6xl font-bold uppercase mt-2 text-background [-webkit-text-stroke:3px_var(--muted-foreground)] [paint-order:stroke_fill] group-hover:text-muted-foreground group-hover:[-webkit-text-stroke-color:var(--background)] transition-[color,-webkit-text-stroke-color] duration-300">
                       {category.title}
                     </h3>
                     <p className="text-muted-foreground mt-3 max-w-md">
