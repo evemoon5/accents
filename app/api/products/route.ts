@@ -9,7 +9,8 @@ export async function GET() {
     .prepare("SELECT id, name, description, price, category, photo_key, sold_out, created_at FROM products ORDER BY sold_out ASC, created_at DESC")
     .all()
 
-  const publicPhotoUrl = process.env.NEXT_PUBLIC_R2_PUBLIC_URL
+  // Адрес хранилища фото: на Cloudflare берём из wrangler.toml, локально из .env.local
+  const publicPhotoUrl = process.env.R2_PUBLIC_URL || process.env.NEXT_PUBLIC_R2_PUBLIC_URL
 
   const products = results.map((row: any) => ({
     id: row.id,

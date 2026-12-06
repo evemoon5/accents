@@ -11,6 +11,10 @@ binding = "ASSETS"
 [observability]
 enabled = true
 
+# Публичный адрес хранилища фото (это не секрет, он виден всем на сайте)
+[vars]
+R2_PUBLIC_URL = "https://pub-533fd6fdb436479db4e23989e75451e7.r2.dev"
+
 [[r2_buckets]]
 binding = "PHOTOS"
 bucket_name = "accents-photos"
