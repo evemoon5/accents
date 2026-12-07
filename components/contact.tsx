@@ -31,9 +31,9 @@ export function Contact() {
                 transition={{ delay: 0.1 }}
                 className="text-5xl md:text-6xl lg:text-7xl font-bold uppercase mt-4 mb-8"
               >
-                Давайте
+                мастерская
                 <br />
-                <span className="text-primary">создадим</span>
+                <span className="text-primary">на связи</span>
               </motion.h2>
 
               <motion.p
@@ -43,7 +43,7 @@ export function Contact() {
                 transition={{ delay: 0.2 }}
                 className="text-muted-foreground text-lg max-w-md mb-12"
               >
-                Хотите уникальное украшение на заказ? Или просто хотите сказать 
+                Хотите уникальное украшение? Или просто хотите сказать 
                 привет? Мы всегда рады новым знакомствам.
               </motion.p>
 
