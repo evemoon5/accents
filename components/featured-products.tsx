@@ -2,7 +2,7 @@
 
 import { useState, useEffect } from "react"
 import { motion, AnimatePresence } from "framer-motion"
-import { Plus, Heart, X } from "lucide-react"
+import { Plus, Heart, X, ShoppingBag } from "lucide-react"
 import Image from "next/image"
 
 type Product = {
@@ -188,8 +188,8 @@ export function FeaturedProducts() {
 
                 {/* Sold out overlay */}
                 {product.soldOut && (
-                  <div className="absolute inset-0 z-10 bg-background/70 flex items-center justify-center">
-                    <span className="px-4 py-2 border border-foreground text-foreground text-sm uppercase tracking-[0.3em]">
+                  <div className="absolute inset-0 z-10 bg-muted-foreground/25 flex items-center justify-center">
+                    <span className="px-4 py-2 border border-foreground text-muted-foreground text-sm uppercase tracking-[0.3em]">
                       Sold out
                     </span>
                   </div>
@@ -206,7 +206,7 @@ export function FeaturedProducts() {
                     aria-label="Добавить в корзину"
                     onClick={(e) => e.stopPropagation()}
                   >
-                    <Plus className="h-6 w-6" />
+                    <ShoppingBag className="h-6 w-6" />
                   </button>
                   <button 
                     className="flex items-center justify-center w-14 h-14 border border-foreground text-foreground hover:border-primary hover:text-primary transition-colors"

@@ -3,7 +3,7 @@
 import { useState } from "react"
 import Link from "next/link"
 import { motion, AnimatePresence } from "framer-motion"
-import { Menu, X, ShoppingBag, ArrowUpRight } from "lucide-react"
+import { Menu, X, ShoppingBag, ArrowUpRight, Search, Heart } from "lucide-react"
 import { Logo } from "@/components/logo"
 
 const navItems = [
@@ -42,6 +42,12 @@ export function Header() {
 
           {/* Right side */}
           <div className="flex items-center gap-6">
+            <button type="button" className="text-foreground hover:opacity-60 transition-opacity" aria-label="Поиск">
+              <Search className="h-5 w-5" />
+            </button>
+            <button type="button" className="text-foreground hover:opacity-60 transition-opacity" aria-label="Избранное">
+              <Heart className="h-5 w-5" />
+            </button>
             <Link href="#cart" className="relative text-foreground">
               <ShoppingBag className="h-5 w-5" />
               {cartCount > 0 && (

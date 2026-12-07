@@ -9,7 +9,7 @@ const footerLinks = {
     { label: "Колье", href: "#catalog" },
     { label: "Браслеты", href: "#catalog" },
     { label: "Обвесы", href: "#catalog" },
-    { label: "Лукбук", href: "#lookbook" },
+    { label: "LOOKBOOK", href: "#lookbook" },
   ],
   info: [
     { label: "О нас", href: "#about" },
@@ -20,7 +20,6 @@ const footerLinks = {
   social: [
     { label: "Instagram", href: "#" },
     { label: "Telegram", href: "#" },
-    { label: "VK", href: "#" },
   ],
 }
 

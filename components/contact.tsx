@@ -83,7 +83,7 @@ export function Contact() {
                 transition={{ delay: 0.4 }}
                 className="flex gap-8"
               >
-                {["Instagram", "Telegram", "YouTube"].map((social) => (
+                {["Instagram", "Telegram"].map((social) => (
                   <Link
                     key={social}
                     href="#"
@@ -127,15 +127,6 @@ export function Contact() {
                   >
                     @accents
                   </a>
-                </div>
-
-                <div>
-                  <p className="text-sm uppercase tracking-widest text-muted-foreground mb-2">
-                    Локация
-                  </p>
-                  <p className="text-2xl md:text-3xl font-medium">
-                    Москва, Россия
-                  </p>
                 </div>
               </motion.div>
             </div>
