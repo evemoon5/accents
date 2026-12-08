@@ -188,7 +188,7 @@ export function FeaturedProducts() {
 
                 {/* Sold out overlay */}
                 {product.soldOut && (
-                  <div className="absolute inset-0 z-10 bg-stone-300/70 flex items-center justify-center">
+                  <div className="absolute inset-0 z-10 bg-background/60 flex items-center justify-center">
                     <span className="px-4 py-2 border border-muted-foreground text-muted-foreground text-sm uppercase tracking-[0.3em]">
                       Sold out
                     </span>
